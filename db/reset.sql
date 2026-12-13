@@ -1,0 +1,12 @@
+-- db/reset.sql
+USE matching;
+
+SET FOREIGN_KEY_CHECKS = 0;
+
+DROP TABLE IF EXISTS trades;
+DROP TABLE IF EXISTS request_log;
+DROP TABLE IF EXISTS orders;
+DROP TABLE IF EXISTS positions;
+DROP TABLE IF EXISTS accounts;
+
+SET FOREIGN_KEY_CHECKS = 1;
